@@ -18,7 +18,7 @@ I installed them in my account /scisoft/users/srio/site-packages directory I cre
 cd 
 mkdir site-packages
 python3 -m pip install --install-option="--prefix=/scisoft/users/srio/site-packages" syned
-python3 -m pip install --install-option="--prefix=/scisoft/users/srio/site-packages" synedoasys-srwpy
+python3 -m pip install --install-option="--prefix=/scisoft/users/srio/site-packages" oasys-srwpy
 ```
 
 
