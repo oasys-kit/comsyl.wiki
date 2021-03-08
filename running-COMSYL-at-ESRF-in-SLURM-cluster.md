@@ -26,7 +26,9 @@ python3 -m pip install --install-option="--prefix=/scisoft/users/srio/site-packa
 ### Define environment
 
 ```
- export PYTHONPATH=/scisoft/users/srio/site-packages/:$PYTHONPATH
+export PYTHONPATH=/scisoft/users/srio/site-packages/:$PYTHONPATH
+
+export LD_PRELOAD=$MKLROOT/lib/intel64_lin/libmkl_gnu_thread.so:$MKLROOT/lib/intel64_lin/libmkl_core.so:/lib/gcc/x86_64-linux-gnu/9/libgomp.so
 ```
 
 ### Download and install COMSYL (in developer mode)
