@@ -1,7 +1,7 @@
 ### Instruction to run COMSYL at ESRF (SLURM)  **** UNDER CONSTRUCTION -- NOT YET WORKING ****
 Loggin in a SLURM machine. From any ESRF machine enter
 ```
- srun --pty /bin/bash -l
+srun --pty /bin/bash -l
 
 ```
 
@@ -13,12 +13,12 @@ module load mpi4py slepc
 ```
 
 ### Install the other python modules needed
-I installed them in my account /scisoft/users/srio/site-packages directory I created. 
+I installed them in my a new directory I created in my account /home/esrf/srio/site-packages. 
 ```
 cd 
 mkdir site-packages
-python3 -m pip install --install-option="--prefix=/scisoft/users/srio/site-packages" syned
-python3 -m pip install --install-option="--prefix=/scisoft/users/srio/site-packages" oasys-srwpy
+python3 -m pip install --prefix=/home/esrf/srio/site-packages syned
+python3 -m pip install --prefix=/home/esrf/srio/site-packages oasys-srwpy
 ```
 
 
@@ -26,7 +26,7 @@ python3 -m pip install --install-option="--prefix=/scisoft/users/srio/site-packa
 ### Define environment
 
 ```
-export PYTHONPATH=/scisoft/users/srio/site-packages/:$PYTHONPATH
+export PYTHONPATH=/home/esrf/srio/site-packages/:$PYTHONPATH
 
 export LD_PRELOAD=$MKLROOT/lib/intel64_lin/libmkl_gnu_thread.so:$MKLROOT/lib/intel64_lin/libmkl_core.so:/lib/gcc/x86_64-linux-gnu/9/libgomp.so
 ```
@@ -37,10 +37,10 @@ cd
 git clone https://github.com/oasys-kit/comsyl
 cd comsyl
 git checkout oasys
-python3 -m pip install --install-option="--prefix=/scisoft/users/srio/site-packages" -e . --no-deps --no-binary :all:
+python3 -m pip install --prefix=/home/esrf/srio/site-packages -e . --no-deps --no-binary :all:
 ```
 
-Finally, from run the test job
+Finally, run the test job
 ```
 cd
 cd comsyl/comsyl
