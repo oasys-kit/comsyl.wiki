@@ -17,8 +17,8 @@ I installed them in my a new directory I created in my account /home/esrf/srio/s
 ```
 cd 
 mkdir site-packages
-python3 -m pip install --prefix=/home/esrf/srio/site-packages syned
-python3 -m pip install --prefix=/home/esrf/srio/site-packages oasys-srwpy
+python3 -m pip install --target=/home/esrf/srio/site-packages syned
+python3 -m pip install --target=/home/esrf/srio/site-packages oasys-srwpy
 ```
 
 
@@ -37,7 +37,7 @@ cd
 git clone https://github.com/oasys-kit/comsyl
 cd comsyl
 git checkout oasys
-python3 -m pip install --prefix=/home/esrf/srio/site-packages -e . --no-deps --no-binary :all:
+python3 -m pip install --target=/home/esrf/srio/site-packages -e . --no-deps --no-binary :all:
 ```
 
 Finally, run the test job
