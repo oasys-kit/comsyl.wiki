@@ -1,5 +1,5 @@
 ### Instruction to run COMSYL at ESRF (SLURM)  **** UNDER CONSTRUCTION -- NOT YET WORKING ****
-Loggin in a SLURM machine. From any ESRF machine enter
+Loggin in a SLURM machine. From slurm-access machine enter
 ```
 srun --pty /bin/bash -l
 
@@ -12,7 +12,7 @@ module load comsyl
 
 ```
 
-### Download and install your own COMSYL (in developer mode)
+### Download and install (in developer mode) your own COMSYL. Needed only one time. 
 ```
 cd
 git clone https://github.com/oasys-kit/comsyl
@@ -21,7 +21,7 @@ git checkout oasys
 python3 -m pip install --user -e . --no-deps --no-binary :all:
 ```
 
-Finally, run the test job
+### Run the test job
 ```
 cd
 cd comsyl/comsyl
