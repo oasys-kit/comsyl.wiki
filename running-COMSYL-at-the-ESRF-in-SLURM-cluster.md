@@ -10,7 +10,6 @@ ssh -X slurm-nice-devel
 
 ```
 module load comsyl
-
 ```
 
 ### Create a directory and populate with the minimum files 
@@ -36,10 +35,17 @@ python3 calculateAutocorrelation.py configurations/septest_cm_new_u18_2m_1h.json
 ## Send a batch
 
 ```
-./slurm_submit configurations/id18_ebs_u18_2500mm.json
+./slurm_submit.sh configurations/id18_ebs_u18_2500mm.json
 ``` 
 
+Check the status: 
 
+```
+squeue -u yourusername
+```
+
+
+Note that you should modify `slurm_submit.sh` to adapt the job dimension, and create new json files with your inputs in the `configuration` directory. 
 
 Good luck!
 
