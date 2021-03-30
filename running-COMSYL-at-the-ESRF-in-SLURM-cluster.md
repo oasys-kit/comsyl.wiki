@@ -1,4 +1,5 @@
-### Instruction to run COMSYL at ESRF (SLURM)  **** UNDER CONSTRUCTION -- NOT YET WORKING ****
+### Instruction to run COMSYL at ESRF (SLURM)  
+
 Loggin to SLURM:
 
 ```
