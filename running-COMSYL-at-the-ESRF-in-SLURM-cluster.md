@@ -13,25 +13,22 @@ module load comsyl
 
 ```
 
-### Download your own COMSYL. Needed only one time. 
+### Create a directory and populate with the minimum files 
 ```
 cd
-git clone https://github.com/oasys-kit/comsyl
-cd comsyl
-git checkout oasys
+mkdir mycomsyl
+cd mycomsyl
+mkdir calculations
+mkdir configurations
+cp /sware/exp/packages/ubuntu20.04/x86_64/comsyl/1.0.13/comsyl/comsyl/configurations/septest_cm_new_u18_2m_1h.json configurations
+cp /sware/exp/packages/ubuntu20.04/x86_64/comsyl/1.0.13/comsyl/comsyl/configurations/id18_ebs_u18_2500mm.json configurations
+cp /sware/exp/packages/ubuntu20.04/x86_64/comsyl/1.0.13/comsyl/comsyl/calculateAutocorrelation.py .
+cp /sware/exp/packages/ubuntu20.04/x86_64/comsyl/1.0.13/slurm_submit.sh .
 ```
 
 
-### Not required: define your COMSYL version
-
+### Run the test job (not needed)
 ```
-python3 -m pip install --user -e . --no-deps --no-binary :all:
-```
-
-### iNot needed: Run the test job
-```
-cd
-cd comsyl/comsyl
 python3 calculateAutocorrelation.py configurations/septest_cm_new_u18_2m_1h.json
 ```
 
@@ -39,11 +36,8 @@ python3 calculateAutocorrelation.py configurations/septest_cm_new_u18_2m_1h.json
 ## Send a batch
 
 ```
-cd
-cd comsyl/comsyl
-cp /sware/packages/ubuntu20.04/comsyl/slurm_submit .
-./slurm_submit
-```
+./slurm_submit configurations/id18_ebs_u18_2500mm.json
+``` 
 
 
 
