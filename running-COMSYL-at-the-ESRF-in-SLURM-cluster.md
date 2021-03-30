@@ -13,16 +13,22 @@ module load comsyl
 
 ```
 
-### Download and install (in developer mode) your own COMSYL. Needed only one time. 
+### Download your own COMSYL. Needed only one time. 
 ```
 cd
 git clone https://github.com/oasys-kit/comsyl
 cd comsyl
 git checkout oasys
+```
+
+
+### Not required: define your COMSYL version
+
+```
 python3 -m pip install --user -e . --no-deps --no-binary :all:
 ```
 
-### Run the test job
+### iNot needed: Run the test job
 ```
 cd
 cd comsyl/comsyl
@@ -31,6 +37,14 @@ python3 calculateAutocorrelation.py configurations/septest_cm_new_u18_2m_1h.json
 
 
 ## Send a batch
+
+```
+cd
+cd comsyl/comsyl
+cp /sware/packages/ubuntu20.04/comsyl/slurm_submit .
+./slurm_submit
+```
+
 
 
 Good luck!
