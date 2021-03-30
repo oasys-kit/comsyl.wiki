@@ -1,9 +1,10 @@
 ### Instruction to run COMSYL at ESRF (SLURM)  **** UNDER CONSTRUCTION -- NOT YET WORKING ****
-Loggin in a SLURM machine. From slurm-access machine enter
-```
-srun --pty /bin/bash -l
+Loggin to SLURM:
 
 ```
+ssh -X slurm-nice-devel
+```
+
 
 ### Load COMSYL dependencies
 
@@ -27,6 +28,10 @@ cd
 cd comsyl/comsyl
 python3 calculateAutocorrelation.py configurations/septest_cm_new_u18_2m_1h.json
 ```
+
+
+## Send a batch
+
 
 Good luck!
 
