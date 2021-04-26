@@ -11,7 +11,7 @@ This guide contains the instructions for installing
 - [SLEPc](###Installation%20of%20SLEPc)
 - [slepc4py](###Installation%20of%20slepc4py)
 - [mpi4py](###Installation%20of%20mpi4py)
-- [COMSYL](###Installation%20of%20COMSYL)
+- [COMSYL](#Installation%20of%20COMSYL)
 
 as well as information on creating the "module" configuration files for PETSC,
 SLEPc, mpi4py and COMSYL.
