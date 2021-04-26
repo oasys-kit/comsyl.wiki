@@ -378,7 +378,7 @@ do
    mpiexec -n 5 python3 -m mpi4py.bench helloworld
 ```
 
-###Installation of COMSYL
+### Installation of COMSYL
 
 Load the "comsyl" module setup with
 ```
