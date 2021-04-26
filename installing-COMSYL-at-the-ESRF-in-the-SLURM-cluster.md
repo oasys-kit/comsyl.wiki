@@ -7,11 +7,11 @@ This guide is for system maintainers, not for users. To run COMSYL on SLURM at E
 This guide contains the instructions for installing
 
 - [PETSC](###Installation%20of%20PETSC)
-- [petsc4py](###Installation%20of%%20petsc4py)
-- [SLEPc](###Installation%20of%%20SLEPc)
-- [slepc4py](###Installation%20of%%20slepc4py)
-- [mpi4py](###Installation%20of%%20mpi4py)
-- [COMSYL](###Installation%20of%%20COMSYL)
+- [petsc4py](###Installation%20of%20petsc4py)
+- [SLEPc](###Installation%20of%20SLEPc)
+- [slepc4py](###Installation%20of%20slepc4py)
+- [mpi4py](###Installation%20of%20mpi4py)
+- [COMSYL](###Installation%20of%20COMSYL)
 
 as well as information on creating the "module" configuration files for PETSC,
 SLEPc, mpi4py and COMSYL.
