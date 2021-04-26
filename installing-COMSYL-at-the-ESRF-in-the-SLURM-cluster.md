@@ -1,4 +1,4 @@
-This guide documents the installation of COMSYL at the ESRF SLURM cluster. The installation was performed by Rainer Wilcke who also contributed wrote this guide.
+This guide documents the installation of COMSYL at the ESRF SLURM cluster. The installation was performed by Rainer Wilcke who also  wrote this guide.
 
 The installation requires to work on a node where "/sware" write-enabled, and the user has rights to write on it. 
 
