@@ -1,6 +1,6 @@
 This guide documents the installation of COMSYL at the ESRF SLURM cluster. The installation was performed by Rainer Wilcke who also  wrote this guide.
 
-The installation requires to work on a node where "/sware" write-enabled, and the user has rights to write on it. 
+The installation requires to work on a node where "/sware" is write-enabled, and the user has rights to write on it. 
 
 This guide is for system maintainers, not for users. To run COMSYL on SLURM at ESRF please visit https://github.com/oasys-kit/comsyl/wiki/running-COMSYL-at-the-ESRF-in-SLURM-cluster
 
@@ -205,7 +205,7 @@ and do
 This also loads Intel/2020 and openmpi/4.1.0, and sets the environment variable 
 PETSC_DIR.
 
-Ran the following "configure" command:
+Run the following "configure" command:
 ```
    python2 ./configure \
    --prefix=/sware/exp/packages/ubuntu20.04/x86_64/slepc/3.14.2
@@ -305,9 +305,6 @@ Unload and load "slepc" again in order to get the newly set PYTHONPATH, then
 If this works, then "slepc4py" was successfully installed.
 
 ## Installation of mpi4py
-
-Follow the information of the "PETSC Installation" guide in
-https://www.mcs.anl.gov/petsc/documentation/installation.html
 
 The instructions are for the "mpi4py" version "3.0.3" using OpenMPI version
 "4.1.0". If a different version is to be installed, change the commands below
