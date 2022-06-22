@@ -16,6 +16,9 @@ This guide contains the instructions for installing
 as well as information on creating the "module" configuration files for PETSC,
 SLEPc, mpi4py and COMSYL.
 
+### Before starting
+- Log-in in the machine ```ub2004-devel``` that can write on the /sware directory
+- when installing packages with pip, define the target directory: ```--target=/sware/exp/packages/ubuntu20.04/x86_64/comsyl/1.0.13/lib/python3.8/site-packages```
 
 ### Installation of PETSC
 
