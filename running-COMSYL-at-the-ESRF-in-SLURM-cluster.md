@@ -69,9 +69,11 @@ now oasys and some dependencies
  
 ```
 python -m pip install https://silx.gitlab-pages.esrf.fr/bob/xraylib/xraylib-4.1.2-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+python -m pip install https://silx.gitlab-pages.esrf.fr/bob/shadow3/shadow3-22.6.3-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
 python -m pip install oasys1
 
 ```
 
-launch ```python -m oasys.canvas```, and install the add-ons SYNED, WOFRY and SRW (do not install ShadowOui, as we did not install shadow3). 
+launch ```python -m oasys.canvas```, and install the add-ons SYNED, WOFRY and SRW (and XOPPY and ShadowOui, but they are not needed by comsyl). 
 
+Have fun. 
