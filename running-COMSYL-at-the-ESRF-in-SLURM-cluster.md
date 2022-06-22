@@ -62,8 +62,8 @@ Then reinstall comsyl dependencies:
 ```
 python3 -m pip install numpy
 python3 -m pip install scipy matplotlib pillow h5py
-python3 -m pip install wheel
-#python3 -m pip install srxraylib syned wofry
+#python3 -m pip install wheel
+python3 -m pip install srxraylib syned wofry
 ```
 now oasys and some dependencies
  
@@ -73,15 +73,18 @@ python -m pip install oasys1
 
 ```
 
+launch ```python -m oasys.canvas```, ignore the update of syned, and install the add-ons SYNED and WOFRY (do not install ShadowOui nor SRW, as we did not install their dependencies). 
+
+
 Install manually SRW:
 ```
-python -m pip install https://silx.gitlab-pages.esrf.fr/bob/oasys1-srwpy/oasys_srwpy-1.0.5-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+#python -m pip install https://silx.gitlab-pages.esrf.fr/bob/oasys1-srwpy/oasys_srwpy-1.0.5-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
 
 python -m pip install wofrysrw --no-deps
 python -m pip install oasys1-srw --no-deps
 python -m pip install scikit-image
 
-launch ```python -m oasys.canvas```, ignore the update of syned, and install the add-ons SYNED and WOFRY (do not install ShadowOui, as we did not install shadow3). 
+
 
 
 ```
