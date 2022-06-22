@@ -33,7 +33,7 @@ python3 calculateAutocorrelation.py configurations/septest_cm_new_u18_2m_1h_ligh
 ```
 (Note that this example uses a syned lightsoure to define the lattice and undulator.)
 
-## Send a batch
+### Send a batch
 
 ```
 ./slurm_submit.sh configurations/id18_ebs_u18_2500mm.json
