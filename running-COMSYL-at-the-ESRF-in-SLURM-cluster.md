@@ -62,11 +62,8 @@ Then reinstall comsyl dependencies:
 ```
 python3 -m pip install numpy
 python3 -m pip install scipy matplotlib pillow h5py
-#python3 -m pip install wheel
-#python3 -m pip install srxraylib syned wofry
 ```
-now oasys and some dependencies
- 
+Now oasys and some dependencies
 ```
 python -m pip install https://silx.gitlab-pages.esrf.fr/bob/xraylib/xraylib-4.1.2-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
 python -m pip install https://silx.gitlab-pages.esrf.fr/bob/shadow3/shadow3-22.6.3-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
