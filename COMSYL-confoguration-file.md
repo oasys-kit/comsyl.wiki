@@ -13,9 +13,11 @@ Sampling and windowing
 - **number_modes**, "The number of coherent modes requested to calculated. They will be in descending order according to their eigenvalues/intensity. For convergence the sum of eigenvalues should sum up to the total intensity."
 - **resonance_detuning**, "Determine at which energy to calculate the modes. 1.0 means first harmonic. 3.0 third harmonic and 0.999 would be 0.001 below the first harmonic."
 - exit_slit_wavefront/minimal_size_horizontal, "Minimal horizontal size [m] of the wavefront as close as possible to the undulator exit slit. Minimal means the wavefront will have at least this size."
-- exit_slit_wavefront/maximal_size_horizontal", "Maximal horizontal size [m] of the wavefront as close as possible to the undulator exit slit. Maximal means the wavefront will have at most this size and may have been cut down."
+- **exit_slit_wavefront/maximal_size_horizontal**, "Maximal horizontal size [m] of the wavefront as close as possible to the undulator exit slit. Maximal means the wavefront will have at most this size and may have been cut down."
 - exit_slit_wavefront/minimal_size_vertical, "Minimal vertical size [m] of the wavefront at the virtual source position. Minimal means the wavefront will have at least this size."
-- exit_slit_wavefront/maximal_size_vertical, "Maximal vertical size [m] of the wavefront at the virtual source position. Maximal means the wavefront will have at most this size and may have been cut down."
+- **exit_slit_wavefront/maximal_size_vertical**, "Maximal vertical size [m] of the wavefront at the virtual source position. Maximal means the wavefront will have at most this size and may have been cut down."
+
+These are not used?
 - source_wavefront/minimal_size_horizontal, "Minimal horizontal size [m] of the wavefront at the virtual source position. Minimal means the wavefront will have at least this size."
 - source_wavefront/maximal_size_horizontal, "Maximal horizontal size [m] of the wavefront at the virtual source position. Maximal means the wavefront will have at most this size and may have been cut down."
 - source_wavefront/minimal_size_vertical, "Minimal vertical size [m] of the wavefront at the virtual source position. Minimal means the wavefront will have at least this size."
@@ -38,7 +40,7 @@ Optional parameters
 - optional/convergence_series_start, "The starting sampling_factor for the convergence series."
 - optional/convergence_series_length, "The length of the convergence series."
 - optional/number_modes_first_step, "Specifies number of modes used in the first step. If absent, number_of_modes is applied."
-- **optional/virtual_source_position**, "The virtual source position: entrance or center. By default entrance is used for alpha nonzero and center for alpha equal zero". "center is not implemented". "entrance" uses initial_z = undulator.period_length()*3 + undulator.length() / 2.0
+- **optional/virtual_source_position**, "The virtual source position: entrance or center. By default entrance is used for alpha nonzero and center for alpha equal zero". "center" is not implemented?. "entrance" uses for trajectory initial_z = undulator.period_length()*3 + undulator.length() / 2.0, for propagation the minimum distance in SRW (~undulator length), and for back-propagation -1.5*undulator length. 
 - optional/two_step_divergence_method, "Sets the divergence method to be used in two step calculation. May be quick or accurate(default)"
 - optional/independent_dimensions, "Create decomposition from independent horizontal and vertical cut."
 - patch/source, "Name of a template configuration file whose settings will patched according to the patch section."
