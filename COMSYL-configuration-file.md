@@ -40,7 +40,7 @@ Optional parameters
 - optional/convergence_series_start, "The starting sampling_factor for the convergence series."
 - optional/convergence_series_length, "The length of the convergence series."
 - optional/number_modes_first_step, "Specifies number of modes used in the first step. If absent, number_of_modes is applied."
-- **optional/virtual_source_position**, "The virtual source position: entrance or center. By default entrance is used for alpha nonzero and center for alpha equal zero". "center" is not implemented?. "entrance" uses for trajectory initial_z = undulator.period_length()*3 + undulator.length() / 2.0, for propagation the minimum distance in SRW (~undulator length), and for back-propagation -1.5*undulator length. 
+- **optional/virtual_source_position**, "The virtual source position: entrance or center. By default entrance is used for alpha nonzero and center for alpha equal zero". "center" is not implemented?. "entrance" uses for trajectory initial_z = undulator.period_length() x 3 + undulator.length() / 2.0, for propagation the minimum distance in SRW (~undulator length), and for back-propagation -1.5 x undulator length. 
 - optional/two_step_divergence_method, "Sets the divergence method to be used in two step calculation. May be quick or accurate(default)"
 - optional/independent_dimensions, "Create decomposition from independent horizontal and vertical cut."
 - patch/source, "Name of a template configuration file whose settings will patched according to the patch section."
