@@ -3,7 +3,7 @@
 Loggin to SLURM:
 
 ```
-ssh -X slurm-nice-devel
+ssh -X user@rnice
 ```
 
 
