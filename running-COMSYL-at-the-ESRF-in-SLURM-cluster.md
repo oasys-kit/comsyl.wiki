@@ -58,10 +58,11 @@ module load comsyl
 python3 -m venv comsyl2env .
 . ./comsyl2env/bin/activate 
 ```
-Then reinstall comsyl dependencies:
+Then reinstall comsyl dependencies (probably not needed):
 ```
 python3 -m pip install numpy
 python3 -m pip install scipy matplotlib pillow h5py
+python3 -m pip install wheel
 ```
 Now oasys and some dependencies
 ```
